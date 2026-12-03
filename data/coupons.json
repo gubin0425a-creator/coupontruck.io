@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T06:29:54.118Z",
+  "last_updated": "2026-12-03T10:56:57.660Z",
   "version": "2.1.0",
   "total_active_offers": 104,
   "categories": {
@@ -1056,14 +1056,14 @@
         },
         {
           "id": "gam-01",
-          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 75% OFF)",
+          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 70% OFF)",
           "code": "자동할인",
-          "desc": "실시간 인기 특가: Warhammer 40,000: Dawn of War IV Commander Edition(-10%), Cyberpunk 2077(-70%), Red Dead Redemption 2(-75%) 등 수천 개 정품 게임 공식 할인",
+          "desc": "실시간 인기 특가: Warhammer 40,000: Dawn of War IV(-10%), Warhammer 40,000: Dawn of War IV Commander Edition(-10%), Cyberpunk 2077(-70%) 등 수천 개 정품 게임 공식 할인",
           "url": "https://store.steampowered.com",
           "expires": "2026-09-12",
           "is_active": true,
           "badge": "스팀특가",
-          "verified_at": "2026-12-02T06:29:53.542Z",
+          "verified_at": "2026-12-03T10:56:56.828Z",
           "type": "COUPON"
         },
         {
@@ -1099,7 +1099,7 @@
           "expires": "2026-12-03",
           "is_active": true,
           "badge": "매주무료",
-          "verified_at": "2026-12-02T06:29:53.542Z",
+          "verified_at": "2026-12-03T10:56:56.828Z",
           "type": "COUPON"
         },
         {
