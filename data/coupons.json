@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:56:57.660Z",
+  "last_updated": "2026-12-04T10:30:15.679Z",
   "version": "2.1.0",
   "total_active_offers": 104,
   "categories": {
@@ -1056,14 +1056,14 @@
         },
         {
           "id": "gam-01",
-          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 70% OFF)",
+          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 43% OFF)",
           "code": "자동할인",
-          "desc": "실시간 인기 특가: Warhammer 40,000: Dawn of War IV(-10%), Warhammer 40,000: Dawn of War IV Commander Edition(-10%), Cyberpunk 2077(-70%) 등 수천 개 정품 게임 공식 할인",
+          "desc": "실시간 인기 특가: HUNGER(-10%), BIOHAZARD requiem(-43%), PRAGMATA(-34%) 등 수천 개 정품 게임 공식 할인",
           "url": "https://store.steampowered.com",
           "expires": "2026-09-12",
           "is_active": true,
           "badge": "스팀특가",
-          "verified_at": "2026-12-03T10:56:56.828Z",
+          "verified_at": "2026-12-04T10:30:14.850Z",
           "type": "COUPON"
         },
         {
@@ -1092,14 +1092,14 @@
         },
         {
           "id": "gam-04",
-          "name": "에픽게임즈 주간 100% 무료 게임 배포 (파이어스톤  - 방치 클릭커 온라인 RPG)",
+          "name": "에픽게임즈 주간 100% 무료 게임 배포 (Strange Antiquities)",
           "code": "100% 무료",
-          "desc": "[지금 무료] 파이어스톤  - 방치 클릭커 온라인 RPG, Bread and Fred 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
+          "desc": "[지금 무료] Strange Antiquities 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
           "url": "https://store.epicgames.com",
-          "expires": "2026-12-03",
+          "expires": "2026-12-10",
           "is_active": true,
           "badge": "매주무료",
-          "verified_at": "2026-12-03T10:56:56.828Z",
+          "verified_at": "2026-12-04T10:30:14.850Z",
           "type": "COUPON"
         },
         {
