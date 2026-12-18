@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T15:35:37.003Z",
+  "last_updated": "2026-12-18T00:10:08.281Z",
   "version": "2.1.0",
   "total_active_offers": 104,
   "categories": {
@@ -1056,14 +1056,14 @@
         },
         {
           "id": "gam-01",
-          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 50% OFF)",
+          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 70% OFF)",
           "code": "자동할인",
-          "desc": "실시간 인기 특가: BIOHAZARD requiem(-43%), 에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)(-30%), 아머드 코어 VI 루비콘의 화염(-50%) 등 수천 개 정품 게임 공식 할인",
+          "desc": "실시간 인기 특가: ELDEN RING(-35%), Baldur's Gate 3(-35%), Cyberpunk 2077(-70%) 등 수천 개 정품 게임 공식 할인",
           "url": "https://store.steampowered.com",
           "expires": "2026-09-12",
           "is_active": true,
           "badge": "스팀특가",
-          "verified_at": "2026-12-17T15:35:35.680Z",
+          "verified_at": "2026-12-18T00:10:07.462Z",
           "type": "COUPON"
         },
         {
@@ -1092,14 +1092,14 @@
         },
         {
           "id": "gam-04",
-          "name": "에픽게임즈 주간 100% 무료 게임 배포 (Skull and Bones Deluxe Edition)",
+          "name": "에픽게임즈 주간 100% 무료 게임 배포 (My Time at Sandrock)",
           "code": "100% 무료",
-          "desc": "[지금 무료] Skull and Bones Deluxe Edition 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
+          "desc": "[지금 무료] My Time at Sandrock 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
           "url": "https://store.epicgames.com",
-          "expires": "2026-12-17",
+          "expires": "2026-12-18",
           "is_active": true,
           "badge": "매주무료",
-          "verified_at": "2026-12-17T15:35:35.680Z",
+          "verified_at": "2026-12-18T00:10:07.462Z",
           "type": "COUPON"
         },
         {
