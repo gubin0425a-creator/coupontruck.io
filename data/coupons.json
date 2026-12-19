@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T00:04:51.413Z",
+  "last_updated": "2026-12-19T14:51:31.292Z",
   "version": "2.1.0",
   "total_active_offers": 104,
   "categories": {
@@ -1063,7 +1063,7 @@
           "expires": "2026-09-12",
           "is_active": true,
           "badge": "스팀특가",
-          "verified_at": "2026-12-19T00:04:50.701Z",
+          "verified_at": "2026-12-19T14:51:30.644Z",
           "type": "COUPON"
         },
         {
@@ -1099,7 +1099,7 @@
           "expires": "2026-12-19",
           "is_active": true,
           "badge": "매주무료",
-          "verified_at": "2026-12-19T00:04:50.701Z",
+          "verified_at": "2026-12-19T14:51:30.644Z",
           "type": "COUPON"
         },
         {
