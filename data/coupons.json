@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T02:32:03.265Z",
+  "last_updated": "2026-12-22T16:28:10.094Z",
   "version": "2.1.0",
   "total_active_offers": 104,
   "categories": {
@@ -1056,14 +1056,14 @@
         },
         {
           "id": "gam-01",
-          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 35% OFF)",
+          "name": "스팀 (Steam) 실시간 주간 & 특별 할인 (최대 70% OFF)",
           "code": "자동할인",
-          "desc": "실시간 인기 특가: Baldur's Gate 3(-35%), ELDEN RING(-35%), Bodycam(-25%) 등 수천 개 정품 게임 공식 할인",
+          "desc": "실시간 인기 특가: Baldur's Gate 3(-35%), ELDEN RING(-35%), Cyberpunk 2077(-70%) 등 수천 개 정품 게임 공식 할인",
           "url": "https://store.steampowered.com",
           "expires": "2026-09-12",
           "is_active": true,
           "badge": "스팀특가",
-          "verified_at": "2026-12-22T02:32:02.819Z",
+          "verified_at": "2026-12-22T16:28:09.665Z",
           "type": "COUPON"
         },
         {
@@ -1092,14 +1092,14 @@
         },
         {
           "id": "gam-04",
-          "name": "에픽게임즈 주간 100% 무료 게임 배포 (Graveyard Keeper)",
+          "name": "에픽게임즈 주간 100% 무료 게임 배포 (Dungeon Clawler)",
           "code": "100% 무료",
-          "desc": "[지금 무료] Graveyard Keeper 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
+          "desc": "[지금 무료] Dungeon Clawler 무료 다운로드 및 영구 소장 가능 (매주 신규 타이틀 갱신)",
           "url": "https://store.epicgames.com",
-          "expires": "2026-12-21",
+          "expires": "2026-12-23",
           "is_active": true,
           "badge": "매주무료",
-          "verified_at": "2026-12-21T00:08:24.160Z",
+          "verified_at": "2026-12-22T16:28:09.665Z",
           "type": "COUPON"
         },
         {
